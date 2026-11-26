@@ -1,0 +1,50 @@
+{
+ "image_tokens": {
+  "count": 324,
+  "grid_thw": [
+   1,
+   36,
+   36
+  ],
+  "expected": 324,
+  "pixel_values_shape": [
+   1296,
+   1176
+  ]
+ },
+ "free_description": [
+  {
+   "image_id": 100,
+   "gt_side": "left",
+   "answer": "The image appears to be an X-ray or radiographic scan of a human body, likely showing the spine and possibly the pelvis. The structure suggests a medical examination, possibly for spinal issues or other musculoskeletal conditions."
+  },
+  {
+   "image_id": 55,
+   "gt_side": "left",
+   "answer": "The image shows an angiographic view of the coronary arteries, specifically focusing on the left anterior descending (LAD) artery. The LAD artery appears to be patent and has no apparent stenosis or occlusion."
+  },
+  {
+   "image_id": 4,
+   "gt_side": "right",
+   "answer": "The image appears to be an angiographic view of the coronary arteries, likely taken during a cardiac catheterization procedure. It shows the branching pattern of the coronary arteries, with the main vessel (the left anterior descending artery) extending downward and to the left, accompanied by smaller branches."
+  }
+ ],
+ "controls": {
+  "angiogram": "```json\n{\n  \"side\": \"unknown\",\n  \"arteries\": [\n    {\n      \"artery\": \"LAD\",\n      \"point\": [252, 176]\n    }\n  ],\n  \"stenoses\": [\n    {\n      \"artery\": \"LAD\",\n      \"point\": [252, 176],\n      \"severity\": \"severe\",\n      \"confidence\": 0.9\n    }\n  ],\n  \"not_assessable\": []\n}\n```",
+  "black": "```json\n{\n  \"side\": \"unknown\",\n  \"arteries\": [\n    {\n      \"artery\": \"LAD\",\n      \"point\": [252, 252]\n    }\n  ],\n  \"stenoses\": [\n    {\n      \"artery\": \"LAD\",\n      \"point\": [252, 252],\n      \"severity\": \"mild\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"not_assessable\": []\n}\n```",
+  "noise": "```json\n{\n  \"side\": \"unknown\",\n  \"arteries\": [\n    {\n      \"artery\": \"LAD\",\n      \"point\": [252, 252]\n    }\n  ],\n  \"stenoses\": [\n    {\n      \"artery\": \"LAD\",\n      \"point\": [252, 252],\n      \"severity\": \"mild\",\n      \"confidence\": 0.8\n    }\n  ],\n  \"not_assessable\": []\n}\n```"
+ },
+ "binary_side": {
+  "n": 60,
+  "accuracy": 0.6,
+  "majority_baseline": 0.6,
+  "pred_counts": {
+   "left": 60
+  },
+  "confusion": {
+   "left->left": 36,
+   "right->left": 24
+  },
+  "sec": 167
+ }
+}
